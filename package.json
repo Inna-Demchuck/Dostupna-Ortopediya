@@ -1,0 +1,29 @@
+{
+  "name": "dostupna-ortopediya",
+  "version": "1.0.0",
+  "description": "Платформа для обміну, оренди та перепродажу засобів реабілітації",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Inna-Demchuck/Dostupna-Ortopediya.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Inna-Demchuck/Dostupna-Ortopediya/issues"
+  },
+  "homepage": "https://github.com/Inna-Demchuck/Dostupna-Ortopediya#readme",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}
