@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Доступна Ортопедія</title>
+   <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+   <header class="header">
+      <!-- Верхній рядок: назва та кнопка -->
+      <div class="header-top">
+         <div class="header-info">
+            <h1 class="logo">Доступна Ортопедія</h1>
+            <p class="subtitle">Обмін, оренда та продаж засобів реабілітації</p>
+         </div>
+         <button id="openModalBtn" class="btn-primary">+ Додати оголошення</button>
+      </div>
+
+      <!-- Нижня частина хедера: 3 кроки -->
+      <div class="steps-grid">
+         <div class="step-card">
+            <span class="step-badge">1</span>
+            <div class="step-text">
+               <strong>Оберіть засіб</strong>
+               <p>Знайдіть потрібне у списку або на карті міста</p>
+            </div>
+         </div>
+
+         <div class="step-card">
+            <span class="step-badge">2</span>
+            <div class="step-text">
+               <strong>Зв'яжіться напряму</strong>
+               <p>Домовтеся про оренду, купівлю чи передачу даром</p>
+            </div>
+         </div>
+
+         <div class="step-card">
+            <span class="step-badge">3</span>
+            <div class="step-text">
+               <strong>Поділіться після одужання</strong>
+               <p>Опублікуйте річ, щоб вона допомогла комусь іншому</p>
+            </div>
+         </div>
+      </div>
+   </header>
+
+   <main class="main-layout">
+      <section class="catalog-panel">
+         <h2>Доступні засоби у Рівному</h2>
+         <div id="itemsList" class="items-list"></div>
+      </section>
+
+      <section class="map-panel">
+         <div id="map">Тут скоро буде карта міста</div>
+      </section>
+   </main>
+
+   <footer class="footer">
+      <p>Доступна Ортопедія — сервіс взаємодопомоги. Перед використанням засобів реабілітації порадьтеся з лікарем.</p>
+   </footer>
+   <script type="module" src="./js/script.js"></script>
+</body>
+
+</html>
