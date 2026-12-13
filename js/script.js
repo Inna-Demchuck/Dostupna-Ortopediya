@@ -1,5 +1,6 @@
 import { items } from "./data.js";
 import "./filters.js";
+import "./preview.js";
 
 const itemsListContainer = document.getElementById("itemsList");
 
@@ -8,7 +9,7 @@ export function renderItems(items) {
 
    items.forEach((item) => {
       const cardHTML = `
-      <article class="item-card">
+      <article class="item-card" data-id="${item.id}">
         <div class="item-card-top">
           <h3 class="item-title">${item.title}</h3>
           <span class="badge badge-${item.dealType}">${item.dealLabel}</span>

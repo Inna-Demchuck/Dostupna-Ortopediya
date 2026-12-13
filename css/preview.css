@@ -1,0 +1,53 @@
+.preview-panel {
+   position: sticky;
+   top: 90px;
+   flex: 1;
+   height: fit-content;
+   background-color: #ffffff;
+   border: 1px solid #e0e6e4;
+   border-radius: 12px;
+   padding: 20px;
+   margin-top: 100px;
+}
+
+.preview-image {
+   width: 100%;
+   height: auto;
+   border-radius: 8px;
+   display: block;
+   margin-bottom: 16px;
+}
+
+.preview-title {
+   font-size: 18px;
+   margin-bottom: 12px;
+   color: #1f2926;
+}
+
+.preview-contacts {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding-top: 12px;
+   border-top: 1px solid #e0e6e4;
+   font-size: 15px;
+}
+
+.preview-phone {
+   color: #2a7b6f;
+   font-weight: 600;
+   text-decoration: none;
+}
+
+.preview-phone:hover {
+   text-decoration: underline;
+}
+
+@media (min-width: 1280px) {
+   .preview-panel img {
+      height: 320px;
+      max-width: 520px;
+      margin: 0 auto 16px;
+      object-fit: cover;
+   }
+}
