@@ -1,0 +1,22 @@
+/* Кнопка в єдиному стилі з картками кроків */
+.btn-primary {
+   background-color: #f4f9f8;
+   color: #2c3e50;
+   padding: 12px 16px;
+   border-radius: 8px;
+   display: flex;
+   align-items: center;
+   gap: 10px;
+   border: 1px solid #dceae7;
+   font-size: 14px;
+   font-weight: 600;
+   cursor: pointer;
+   transition:
+      background-color 0.2s,
+      border-color 0.2s;
+}
+
+.btn-primary:hover {
+   background-color: #e4f2ef;
+   border-color: #2a7b6f;
+}

@@ -1,0 +1,15 @@
+/* Підвал сайту */
+.footer {
+   position: fixed;
+   bottom: 0;
+   left: 0;
+   width: 100%;
+   z-index: 100;
+   padding: 12px 32px;
+   background-color: #ffffff;
+   border-top: 1px solid #e0e6e4;
+   font-size: 14px;
+   color: #7f8c8d;
+   text-align: center;
+   justify-content: center;
+}

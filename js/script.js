@@ -1,15 +1,11 @@
 import { items } from "./data.js";
-// 2. Знаходимо контейнер у HTML, куди будемо вставляти картки
+
 const itemsListContainer = document.getElementById("itemsList");
 
-// 3. Функція, яка малює (рендерить) переданий масив карток на сторінці
-function renderItems(itemsArray) {
-   // Очищаємо контейнер перед новим малюванням, щоб картки не дублювалися
+function renderItems(items) {
    itemsListContainer.innerHTML = "";
 
-   // Проходимо по кожному об'єкту в масиві
-   itemsArray.forEach((item) => {
-      // Формуємо HTML-розмітку однієї картки
+   items.forEach((item) => {
       const cardHTML = `
       <article class="item-card">
         <div class="item-card-top">
@@ -24,10 +20,8 @@ function renderItems(itemsArray) {
       </article>
     `;
 
-      // Додаємо картку всередину контейнера
       itemsListContainer.insertAdjacentHTML("beforeend", cardHTML);
    });
 }
 
-// 4. Викликаємо функцію при завантаженні сторінки
 renderItems(items);

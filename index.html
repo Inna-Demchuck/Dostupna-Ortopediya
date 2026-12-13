@@ -20,7 +20,7 @@
       </div>
 
       <!-- Нижня частина хедера: 3 кроки -->
-      <div class="steps-grid">
+      <div class="steps">
          <div class="step-card">
             <span class="step-badge">1</span>
             <div class="step-text">
@@ -50,6 +50,12 @@
    <main class="main-layout">
       <section class="catalog-panel">
          <h2>Доступні засоби у Рівному</h2>
+         <div class="filters">
+            <button data-type="all" class="filters-btn btn-primary active">Усі</button>
+            <button data-type="rent" class="filters-btn btn-primary">Оренда</button>
+            <button data-type="sale" class="filters-btn btn-primary">Продаж</button>
+            <button data-type="free" class="filters-btn btn-primary">Віддам даром</button>
+         </div>
          <div id="itemsList" class="items-list"></div>
       </section>
 
