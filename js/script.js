@@ -1,8 +1,9 @@
 import { items } from "./data.js";
+import "./filters.js";
 
 const itemsListContainer = document.getElementById("itemsList");
 
-function renderItems(items) {
+export function renderItems(items) {
    itemsListContainer.innerHTML = "";
 
    items.forEach((item) => {
